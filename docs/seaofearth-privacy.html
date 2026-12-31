@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>지구의 바다 개인정보처리방침 · Sea of Earth Privacy Policy</title>
+<style>
+  :root { --bg: #f2f5f8; --line: #cbd5e1; --text: #172033; --muted: #4a5670; --accent: #1f5f96; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #0f1726; --line: #2b3b58; --text: #e8eef6; --muted: #b3c2d8; --accent: #8cc8f5; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); line-height: 1.75; overflow-wrap: anywhere; word-break: keep-all;
+    font-family: "Malgun Gothic", "Apple SD Gothic Neo", system-ui, sans-serif; }
+  a { color: var(--accent); }
+  .page { max-width: 720px; margin: 0 auto; padding: 32px 16px 80px; }
+  h1 { font-size: clamp(1.35rem, 1.1rem + 1.2vw, 1.9rem); margin: 0; line-height: 1.4; }
+  h2 { font-size: 1.08rem; margin: 28px 0 8px; padding-top: 18px; border-top: 1px solid var(--line); }
+  p, li, td { color: var(--muted); }
+  ul { margin: 8px 0; padding-left: 20px; }
+  table { width: 100%; border-collapse: collapse; margin-top: 8px; font-size: .94rem; }
+  th, td { text-align: left; vertical-align: top; padding: 8px 6px; border-bottom: 1px solid var(--line); }
+  hr { border: 0; border-top: 3px double var(--line); margin: 56px 0 32px; }
+  @media (max-width: 560px) {
+    thead { display: none; }
+    table, tbody, tr, td { display: block; width: 100%; }
+    tr { padding: 8px 0; border-bottom: 1px solid var(--line); }
+    td { border: 0; padding: 1px 0; }
+    td:first-child { color: var(--text); font-weight: 600; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+<p><a href="#en">English version below ↓</a></p>
+<article lang="ko" id="ko">
+<h1>지구의 바다 개인정보처리방침</h1>
+<ul class="meta">
+<li>앱: 지구의 바다 (com.sgshs.simple.seaofearth)</li>
+<li>개발자: genishs</li>
+<li>시행일: 2027년 1월 1일</li>
+</ul>
+
+<h2>요약</h2>
+<ul>
+<li>개발자는 이름, 이메일, 위치, 연락처, 광고 ID 같은 개인정보를 요구하거나 모으지 않습니다.</li>
+<li>계정, 로그인, 광고, 결제, 분석 도구가 없습니다.</li>
+<li>권한은 인터넷 접속 하나입니다. 기기의 위치 정보는 쓰지 않습니다.</li>
+<li>화면에 보이는 나라·지방 이름과 경위도는 <b>지도 화면 한가운데</b>의 것입니다. 기기의 위치가 아니며, 앱에 든 자료로 기기 안에서 셈하고 어디에도 보내지 않습니다.</li>
+<li>다만 지도를 받아 오려면 아래의 외부 서버에 접속해야 하고, 그 서버는 기기의 IP 주소와 요청 내용을 보게 됩니다.</li>
+</ul>
+
+<h2>1. 앱이 접속하는 서버</h2>
+<table>
+<thead><tr><th>주소</th><th>운영</th><th>언제</th><th>받는 것</th></tr></thead>
+<tbody>
+<tr><td>tiles.maps.eox.at</td><td>EOX IT Services GmbH (오스트리아)</td><td>지도를 가까이 볼 때</td><td>위성영상 조각</td></tr>
+<tr><td>gibs.earthdata.nasa.gov</td><td>미국 NASA (GIBS)</td><td>지도를 멀리서 볼 때, 또는 배경 영상으로 고른 때</td><td>지구 영상 조각</td></tr>
+<tr><td>tiles.mapterhorn.com</td><td>Mapterhorn</td><td>지도를 볼 때</td><td>지형 높이 조각</td></tr>
+<tr><td>raw.githubusercontent.com</td><td>GitHub</td><td>앱을 켜 지구가 뜬 뒤, 하루에 한 번까지</td><td>로딩 화면의 안내 문구(글자만)</td></tr>
+</tbody>
+</table>
+<p>접속할 때 서버에 전해질 수 있는 것은 다음과 같습니다.</p>
+<ul>
+<li>IP 주소와 접속 시각</li>
+<li>요청한 지도 조각의 번호. 이것으로 <b>화면에서 보고 있는 지역</b>을 짐작할 수 있습니다(기기의 실제 위치가 아닙니다).</li>
+<li>화면을 그리는 구성 요소(WebView)가 보내는 기술 정보(안드로이드와 WebView 판, 기기 모델명, 앱의 패키지 이름이 포함될 수 있음)</li>
+</ul>
+<p>앱은 이름, 계정, 기기 식별자를 만들어 붙이지 않습니다. 개발자는 위 서버의 접속 기록을 받지 않습니다. 각 서버가 기록을 얼마나 보관하고 어떻게 쓰는지는 각 운영자의 방침을 따릅니다. 앱의 접속은 암호화(HTTPS)됩니다.</p>
+
+<h2>2. 기기에 저장하는 것</h2>
+<table>
+<thead><tr><th>항목</th><th>목적</th></tr></thead>
+<tbody>
+<tr><td>화질 단계, 바다 밑 지형 보기 여부, 파도 세기, 가운데 십자 표시 여부</td><td>다음에 켤 때 같은 설정으로 보기</td></tr>
+<tr><td>처음 안내를 확인했는지</td><td>같은 안내를 다시 띄우지 않기</td></tr>
+<tr><td>새로 받은 로딩 문구와 마지막으로 확인한 시각</td><td>하루 한 번만 받고, 다음 로딩 화면에 표시</td></tr>
+<tr><td>지도 영상·지형의 임시 저장(캐시)</td><td>같은 곳을 다시 받지 않기</td></tr>
+</tbody>
+</table>
+<p>이 정보는 개발자에게 전송되지 않습니다. 앱의 저장공간을 지우거나 앱을 삭제하면 함께 지워집니다. 클라우드 백업 대상에서 제외해 두었습니다.</p>
+
+<h2>3. 외부 링크</h2>
+<p>「데이터 출처」 화면, 이 방침, 지도 아래의 출처 표시에서 링크를 누르면 기기의 브라우저가 열립니다. 그 뒤에는 해당 사이트의 방침이 적용됩니다.</p>
+
+<h2>4. 안드로이드 시스템 구성 요소</h2>
+<p>앱 화면은 안드로이드 시스템 WebView(Google 제공)에서 동작합니다. 앱은 WebView 의 사용 통계 수집에 참여하지 않도록 설정했습니다. WebView 는 기기 설정에 따라 위험한 주소인지 검사(세이프 브라우징)하는 등의 목적으로 Google 에 접속할 수 있으며, 이는 Google 의 방침을 따릅니다.</p>
+
+<h2>5. 어린이</h2>
+<p>이 앱은 만 13세 미만 어린이를 주 대상으로 만들지 않았습니다.</p>
+
+<h2>6. 방침의 변경</h2>
+<p>앱의 동작이 달라지면 이 방침을 고치고 시행일을 새로 적습니다.</p>
+
+<h2>7. 문의</h2>
+<ul>
+<li>이메일: <a href="mailto:genishs@gmail.com">genishs@gmail.com</a></li>
+<li>이 방침의 웹 주소: <a href="https://genishs.github.io/adrddday-privacy/seaofearth-privacy.html">https://genishs.github.io/adrddday-privacy/seaofearth-privacy.html</a></li>
+</ul>
+</article>
+<hr>
+<article lang="en" id="en">
+<h1>Privacy Policy — Sea of Earth (지구의 바다)</h1>
+<ul class="meta">
+<li>App: Sea of Earth / 지구의 바다 (com.sgshs.simple.seaofearth)</li>
+<li>Developer: genishs</li>
+<li>Effective date: January 1, 2027</li>
+</ul>
+
+<h2>Summary</h2>
+<ul>
+<li>The developer does not ask for or collect personal information such as your name, email, location, contacts or advertising ID.</li>
+<li>There are no accounts, sign-in, ads, payments or analytics tools.</li>
+<li>The only permission is internet access. The app does not use your device location.</li>
+<li>To show the map, the app connects to the third-party servers below. Those servers see your IP address and what was requested.</li>
+<li>The country and region names and the coordinates on screen describe the <b>centre of the map view</b>. They are not your device's location; they are worked out on your device from data inside the app and are not sent anywhere.</li>
+</ul>
+
+<h2>1. Servers the app connects to</h2>
+<table>
+<thead><tr><th>Address</th><th>Operator</th><th>When</th><th>What is downloaded</th></tr></thead>
+<tbody>
+<tr><td>tiles.maps.eox.at</td><td>EOX IT Services GmbH (Austria)</td><td>Viewing the map up close</td><td>Satellite image tiles</td></tr>
+<tr><td>gibs.earthdata.nasa.gov</td><td>NASA (GIBS)</td><td>Viewing from far away, or when chosen as the background</td><td>Earth image tiles</td></tr>
+<tr><td>tiles.mapterhorn.com</td><td>Mapterhorn</td><td>Viewing the map</td><td>Terrain height tiles</td></tr>
+<tr><td>raw.githubusercontent.com</td><td>GitHub</td><td>After the globe appears, at most once a day</td><td>Loading screen messages (text only)</td></tr>
+</tbody>
+</table>
+<p>A server may receive:</p>
+<ul>
+<li>Your IP address and the time of the request</li>
+<li>The numbers of the map tiles requested, which can indicate <b>the area you are looking at on screen</b> (not your actual location)</li>
+<li>Technical information sent by the component that draws the screen (WebView): possibly the Android and WebView version, device model and the app's package name</li>
+</ul>
+<p>The app does not attach a name, account or device identifier that it created. The developer does not receive these servers' access logs. How long each operator keeps logs and how it uses them follows that operator's own policy. Connections are encrypted (HTTPS).</p>
+
+<h2>2. What is stored on your device</h2>
+<table>
+<thead><tr><th>Item</th><th>Purpose</th></tr></thead>
+<tbody>
+<tr><td>Quality level, seafloor on/off, wave strength, centre cross mark on/off</td><td>Keep your settings</td></tr>
+<tr><td>Whether you have confirmed the first-start notice</td><td>Do not show it again</td></tr>
+<tr><td>Downloaded loading messages and the last check time</td><td>Download at most once a day; show them next time</td></tr>
+<tr><td>Cache of map imagery and terrain</td><td>Avoid downloading the same area again</td></tr>
+</tbody>
+</table>
+<p>None of this is sent to the developer. Clearing the app's storage or uninstalling the app removes it. It is excluded from cloud backup.</p>
+
+<h2>3. External links</h2>
+<p>Tapping a link on the data sources screen, in this policy, or in the source line under the map opens your device's browser. That site's policy then applies.</p>
+
+<h2>4. Android system components</h2>
+<p>The app's screen runs in Android System WebView (provided by Google). The app opts out of WebView's usage metrics collection. Depending on your device settings, WebView may connect to Google, for example to check for unsafe addresses (Safe Browsing), under Google's policy.</p>
+
+<h2>5. Children</h2>
+<p>The app is not primarily directed at children under 13.</p>
+
+<h2>6. Changes</h2>
+<p>If the app's behaviour changes, this policy will be updated with a new effective date.</p>
+
+<h2>7. Contact</h2>
+<ul>
+<li>Email: <a href="mailto:genishs@gmail.com">genishs@gmail.com</a></li>
+<li>Web address of this policy: <a href="https://genishs.github.io/adrddday-privacy/seaofearth-privacy.html">https://genishs.github.io/adrddday-privacy/seaofearth-privacy.html</a></li>
+</ul>
+</article>
+</div>
+</body>
+</html>
